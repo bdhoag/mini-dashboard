@@ -100,3 +100,7 @@ Returns metrics such as total games, average score, total playtime, and win rate
 
 - Data is stored in a **local JSON file** for simplicity.
 - This project is intended as a **demo implementation**, not a production-ready system.
+
+## Screenshot
+
+![Analytics Dashboard UI](./screencapture-localhost-5173-2026-03-11-01_33_59.png)
