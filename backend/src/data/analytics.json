@@ -1,0 +1,128 @@
+[
+  {
+    "id": "1",
+    "game": "Valorant",
+    "player": "Alex",
+    "score": 240,
+    "duration": 35,
+    "result": "win",
+    "createdAt": "2026-03-01T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "game": "CSGO",
+    "player": "John",
+    "score": 180,
+    "duration": 40,
+    "result": "lose",
+    "createdAt": "2026-03-01T11:30:00Z"
+  },
+  {
+    "id": "3",
+    "game": "League of Legends",
+    "player": "Mike",
+    "score": 210,
+    "duration": 42,
+    "result": "win",
+    "createdAt": "2026-03-02T09:20:00Z"
+  },
+  {
+    "id": "4",
+    "game": "Valorant",
+    "player": "Sarah",
+    "score": 195,
+    "duration": 33,
+    "result": "lose",
+    "createdAt": "2026-03-02T14:10:00Z"
+  },
+  {
+    "id": "5",
+    "game": "Fortnite",
+    "player": "Chris",
+    "score": 260,
+    "duration": 28,
+    "result": "win",
+    "createdAt": "2026-03-03T08:45:00Z"
+  },
+  {
+    "id": "6",
+    "game": "CSGO",
+    "player": "Emma",
+    "score": 170,
+    "duration": 38,
+    "result": "lose",
+    "createdAt": "2026-03-03T12:00:00Z"
+  },
+  {
+    "id": "7",
+    "game": "League of Legends",
+    "player": "David",
+    "score": 230,
+    "duration": 44,
+    "result": "win",
+    "createdAt": "2026-03-04T10:15:00Z"
+  },
+  {
+    "id": "8",
+    "game": "Fortnite",
+    "player": "Anna",
+    "score": 215,
+    "duration": 31,
+    "result": "win",
+    "createdAt": "2026-03-04T16:30:00Z"
+  },
+  {
+    "id": "9",
+    "game": "Valorant",
+    "player": "Kevin",
+    "score": 205,
+    "duration": 36,
+    "result": "win",
+    "createdAt": "2026-03-05T09:10:00Z"
+  },
+  {
+    "id": "10",
+    "game": "CSGO",
+    "player": "Laura",
+    "score": 160,
+    "duration": 34,
+    "result": "lose",
+    "createdAt": "2026-03-05T13:20:00Z"
+  },
+  {
+    "id": "11",
+    "game": "League of Legends",
+    "player": "Tom",
+    "score": 220,
+    "duration": 41,
+    "result": "win",
+    "createdAt": "2026-03-06T11:05:00Z"
+  },
+  {
+    "id": "12",
+    "game": "Fortnite",
+    "player": "Lisa",
+    "score": 250,
+    "duration": 29,
+    "result": "win",
+    "createdAt": "2026-03-06T15:40:00Z"
+  },
+  {
+    "id": "1883e4cf-1685-4824-814d-6a02e3c75b36",
+    "game": "Valorant",
+    "player": "Daniel",
+    "score": 225,
+    "duration": 37,
+    "result": "win",
+    "createdAt": "2026-03-10T17:24:55.910Z"
+  },
+  {
+    "id": "aee823cd-9c7d-4622-b699-ee9c341f4921",
+    "game": "Fortnite",
+    "player": "Olivia",
+    "score": 210,
+    "duration": 45,
+    "result": "win",
+    "createdAt": "2026-03-10T17:46:42.488Z"
+  }
+]
